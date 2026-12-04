@@ -20,6 +20,7 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [3884-first-matching-character-from-both-ends](https://github.com/zodiac143o/Leetcode-challenge/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
 | ------- |
@@ -47,4 +48,8 @@
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0509-fibonacci-number) |
+## String
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/zodiac143o/Leetcode-challenge/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
