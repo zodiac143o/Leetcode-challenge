@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [1232-check-if-it-is-a-straight-line](https://github.com/zodiac143o/Leetcode-challenge/tree/master/1232-check-if-it-is-a-straight-line) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/zodiac143o/Leetcode-challenge/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/zodiac143o/Leetcode-challenge/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Hash Table
@@ -34,6 +35,7 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0007-reverse-integer) |
 | [0509-fibonacci-number](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0509-fibonacci-number) |
+| [1232-check-if-it-is-a-straight-line](https://github.com/zodiac143o/Leetcode-challenge/tree/master/1232-check-if-it-is-a-straight-line) |
 | [2235-add-two-integers](https://github.com/zodiac143o/Leetcode-challenge/tree/master/2235-add-two-integers) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/zodiac143o/Leetcode-challenge/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## Dynamic Programming
@@ -52,4 +54,8 @@
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/zodiac143o/Leetcode-challenge/tree/master/3884-first-matching-character-from-both-ends) |
+## Geometry
+|  |
+| ------- |
+| [1232-check-if-it-is-a-straight-line](https://github.com/zodiac143o/Leetcode-challenge/tree/master/1232-check-if-it-is-a-straight-line) |
 <!---LeetCode Topics End-->
