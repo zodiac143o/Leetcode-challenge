@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0136-single-number](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0136-single-number) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/zodiac143o/Leetcode-challenge/tree/master/1232-check-if-it-is-a-straight-line) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/zodiac143o/Leetcode-challenge/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/zodiac143o/Leetcode-challenge/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -58,4 +59,8 @@
 |  |
 | ------- |
 | [1232-check-if-it-is-a-straight-line](https://github.com/zodiac143o/Leetcode-challenge/tree/master/1232-check-if-it-is-a-straight-line) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
