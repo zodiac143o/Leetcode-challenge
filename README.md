@@ -14,6 +14,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0001-two-sum) |
+| [0389-find-the-difference](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0389-find-the-difference) |
 ## Enumeration
 |  |
 | ------- |
@@ -30,6 +31,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0389-find-the-difference](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0389-find-the-difference) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/zodiac143o/Leetcode-challenge/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Math
 |  |
@@ -60,6 +62,7 @@
 ## String
 |  |
 | ------- |
+| [0389-find-the-difference](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0389-find-the-difference) |
 | [3884-first-matching-character-from-both-ends](https://github.com/zodiac143o/Leetcode-challenge/tree/master/3884-first-matching-character-from-both-ends) |
 ## Geometry
 |  |
@@ -71,4 +74,5 @@
 | [0136-single-number](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0342-power-of-four) |
+| [0389-find-the-difference](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0389-find-the-difference) |
 <!---LeetCode Topics End-->
