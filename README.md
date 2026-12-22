@@ -36,6 +36,7 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0007-reverse-integer) |
 | [0231-power-of-two](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0231-power-of-two) |
+| [0342-power-of-four](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0509-fibonacci-number) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/zodiac143o/Leetcode-challenge/tree/master/1232-check-if-it-is-a-straight-line) |
 | [2235-add-two-integers](https://github.com/zodiac143o/Leetcode-challenge/tree/master/2235-add-two-integers) |
@@ -48,6 +49,7 @@
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0231-power-of-two) |
+| [0342-power-of-four](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
@@ -66,4 +68,5 @@
 | ------- |
 | [0136-single-number](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0231-power-of-two) |
+| [0342-power-of-four](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0342-power-of-four) |
 <!---LeetCode Topics End-->
