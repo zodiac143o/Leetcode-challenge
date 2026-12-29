@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0136-single-number](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0136-single-number) |
+| [0349-intersection-of-two-arrays](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0349-intersection-of-two-arrays) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/zodiac143o/Leetcode-challenge/tree/master/1232-check-if-it-is-a-straight-line) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/zodiac143o/Leetcode-challenge/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/zodiac143o/Leetcode-challenge/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -14,6 +15,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0001-two-sum) |
+| [0349-intersection-of-two-arrays](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0389-find-the-difference) |
 ## Enumeration
 |  |
@@ -23,6 +25,7 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0349-intersection-of-two-arrays](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0349-intersection-of-two-arrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/zodiac143o/Leetcode-challenge/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
@@ -31,6 +34,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0349-intersection-of-two-arrays](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0389-find-the-difference) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/zodiac143o/Leetcode-challenge/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Math
@@ -75,4 +79,8 @@
 | [0231-power-of-two](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0389-find-the-difference) |
+## Binary Search
+|  |
+| ------- |
+| [0349-intersection-of-two-arrays](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0349-intersection-of-two-arrays) |
 <!---LeetCode Topics End-->
