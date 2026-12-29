@@ -8,6 +8,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0136-single-number](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0136-single-number) |
 | [0349-intersection-of-two-arrays](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0349-intersection-of-two-arrays) |
+| [0977-squares-of-a-sorted-array](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0977-squares-of-a-sorted-array) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/zodiac143o/Leetcode-challenge/tree/master/1232-check-if-it-is-a-straight-line) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/zodiac143o/Leetcode-challenge/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/zodiac143o/Leetcode-challenge/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -26,6 +27,7 @@
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0349-intersection-of-two-arrays](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0349-intersection-of-two-arrays) |
+| [0977-squares-of-a-sorted-array](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0977-squares-of-a-sorted-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/zodiac143o/Leetcode-challenge/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
@@ -36,6 +38,7 @@
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0389-find-the-difference) |
+| [0977-squares-of-a-sorted-array](https://github.com/zodiac143o/Leetcode-challenge/tree/master/0977-squares-of-a-sorted-array) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/zodiac143o/Leetcode-challenge/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Math
 |  |
